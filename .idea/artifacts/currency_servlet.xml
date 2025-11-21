@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="currency servlet">
+    <output-path>$PROJECT_DIR$/out/artifacts/currency_servlet</output-path>
+    <root id="root">
+      <element id="javaee-facet-resources" facet="CurrencyServer/web/Web" />
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="CurrencyServer" />
+        </element>
+      </element>
+    </root>
+  </artifact>
+</component>

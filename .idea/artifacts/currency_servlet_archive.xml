@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="currency servlet archive">
+    <output-path>$PROJECT_DIR$/out/artifacts/currency_servlet_archive</output-path>
+    <root id="archive" name="currency servlet archive.war">
+      <element id="artifact" artifact-name="currency servlet" />
+    </root>
+  </artifact>
+</component>
